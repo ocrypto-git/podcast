@@ -25,19 +25,19 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>【暗号資産】BTC急反発に潜む違和感。耐量子合意に沸く裏で米国勢が動かないワケ</title>
+      <title>【暗号資産】BTC急騰の裏で何が？耐量子合意の歓喜と市場が見落とす草案の現実</title>
       <description>サラリーマン投資家「おくりぷと課長」と天の声「A子さん」がお届けする、哀愁と笑いの投資エンタメポッドキャスト！
 
 【本日の深層解剖テーマ】
-ビットコインが耐量子合意の材料で急伸し5万ドル台を回復したものの、その背景にある巨額のショート清算と、沈黙を守る米国勢の思惑を深層解剖します。
+ビットコインが耐量子アップグレードを巡る開発者の歩み寄りを機に急騰した背景と、実装までのタイムラグや上値を抑えるマクロ環境の実態を解剖します。
 
 【聴きどころ・ハイライト】
-・大晦日の納豆事件と、慌てて逃げ出すショート勢の踏み上げ劇
-・価格急伸の裏で「Coinbaseプレミアム」が語る現物需要のリアル
-・米長期金利の高止まりとマクロ環境が暗号資産の上値に落とす影
+・対立していた「Waystone」と「Hashstone」が電撃合意に至った技術的妥協点
+・空売りポジションの強制清算がもたらした価格急反発と、過去の大型アップグレードから見る実装の現実
+・オンチェーンデータが示す取引所在庫の減少と、高止まりする米実質金利が投げかける影
 
 【本日の注目ポイント】
-短期保有勢の平均買値を終値ベースで超えていけるか、そして現物ETFへの資金流入が定着するかという本物の需給転換の兆候。
+短期保有者の平均コスト水準を日足終値で明確に回復できるか、そして米系現物市場での持続的なプレミアム買いが続くかどうかが大局の分かれ目となります。
 
 ▼ 詳しいデータと大局の解説は note の記事で（ひらがなで「おくりぷと」と検索）
 https://note.com/ocrypto/n/n95723a2a9cdc
@@ -45,9 +45,9 @@ https://note.com/ocrypto/n/n95723a2a9cdc
 ※本番組は投資判断の助言を目的としたものではありません。投資は自己責任で行ってください。</description>
       <link>https://note.com/ocrypto/n/n95723a2a9cdc</link>
       <guid isPermaLink="false">ocrypto-podcast-20261231_暗号資産_逆転_暴落の裏でBTC現物が消えている_悲観論を覆</guid>
-      <pubDate>Thu, 31 Dec 2026 15:19:32 +0900</pubDate>
-      <enclosure url="https://ocrypto-git.github.io/podcast/episodes/20261231_%E6%9A%97%E5%8F%B7%E8%B3%87%E7%94%A3_%E8%A3%8F%E5%81%B4_%E8%80%90%E9%87%8F%E5%AD%90%E5%90%88%E6%84%8F%E3%81%AB%E6%B2%B8%E3%81%8FBTC%E3%80%82%E7%B1%B3%E5%9B%BD%E5%8B%A2%E3%81%8C%E3%81%BE%E3%81%A0%E5%8B%95%E3%81%8B%E3%81%AA%E3%81%84.mp3" length="4097715" type="audio/mpeg"/>
-      <itunes:duration>02:08</itunes:duration>
+      <pubDate>Thu, 31 Dec 2026 15:53:11 +0900</pubDate>
+      <enclosure url="https://ocrypto-git.github.io/podcast/episodes/20261231_%E6%9A%97%E5%8F%B7%E8%B3%87%E7%94%A3_%E6%B3%A8%E7%9B%AE_BTC%E6%80%A5%E9%A8%B0%E3%82%92%E6%94%AF%E3%81%88%E3%81%9F%E9%87%8F%E5%AD%90%E5%90%88%E6%84%8F%E3%80%82%E5%B8%82%E5%A0%B4%E3%81%8C%E8%A6%8B%E8%90%BD%E3%81%A8%E3%81%99%E8%8D%89.mp3" length="4601774" type="audio/mpeg"/>
+      <itunes:duration>02:24</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:author>おくりぷと (Ocrypto)</itunes:author>
       <itunes:image href="https://ocrypto-git.github.io/podcast/cover_v4.jpg"/>
